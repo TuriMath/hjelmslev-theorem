@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+e82f3ed0cd65b597427698b0b81fcaecce313fefcf823e71b93336f8f78714ba  Theorems/HjelmslevTheorem/A.lean
+c51b21dddf0d9124176dc7cca1e7722e3051c844a7afcd7efb0fd843c0d0c0a5  Theorems/HjelmslevTheorem/B.lean
+e3443ffed9f18e9a74dc9c49db88413b4250ed114c2fdc7851daa5785585b172  Theorems/HjelmslevTheorem/Equiv.lean
