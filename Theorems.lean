@@ -2,3 +2,4 @@
 import Theorems.HjelmslevTheorem.A
 import Theorems.HjelmslevTheorem.B
 import Theorems.HjelmslevTheorem.Equiv
+import Theorems.HjelmslevTheorem.Proof
